@@ -1,10 +1,10 @@
-mod day1;
+mod day2;
 
 use std::fs;
 use std::path::PathBuf;
 use std::process::Command;
 
-use day1::day1;
+use day2::day2;
 
 fn input_path(day_file: &str) -> PathBuf {
     let repo_root = Command::new("git")
@@ -20,6 +20,6 @@ fn input_path(day_file: &str) -> PathBuf {
 }
 
 fn main() {
-    let input = fs::read_to_string(input_path("day1")).unwrap();
-    day1(&input);
+    let input = fs::read_to_string(input_path("day2")).unwrap();
+    day2(&input);
 }
